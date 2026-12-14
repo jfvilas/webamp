@@ -4,7 +4,7 @@ Winamp 2 inside a [Kwirth](https://kwirthmagnify.dev) tab, powered by [Webamp](h
 Jordan Eldredge's Winamp in JavaScript. It starts with a playlist of internet radio stations already loaded,
 and you can drop your own songs and skins onto it.
 
-![The player](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/webamp/docs/screenshots/player.png)
+![The player](https://raw.githubusercontent.com/jfvilas/webamp/master/docs/screenshots/player.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/webamp`)
@@ -58,11 +58,11 @@ Your browser needs to reach GitHub (for the playlists) and the radio stations th
 
 The setup, with the playlist:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/webamp/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/webamp/master/docs/screenshots/setup.png)
 
 Full screen:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/webamp/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/webamp/master/docs/screenshots/fullscreen.png)
 
 ## Building
 
