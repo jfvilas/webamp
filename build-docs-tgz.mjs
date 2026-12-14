@@ -56,7 +56,7 @@ try {
         'both are listed in the jfvilas marketplace, `https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json`.',
         'Kwirth then opens it from the help button of the channel.',
         '',
-        'Source: https://github.com/jfvilas/kwirth (folder `plugins/webamp/docs/guide`).',
+        'Source: https://github.com/jfvilas/webamp (folder `docs/guide`).',
         ''
     ].join('\n'))
 

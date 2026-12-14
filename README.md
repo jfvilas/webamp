@@ -7,7 +7,7 @@ and you can drop your own songs and skins onto it.
 ![The player](https://raw.githubusercontent.com/jfvilas/webamp/master/docs/screenshots/player.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/webamp`)
+- Plugin source: https://github.com/jfvilas/webamp
 - Webamp is MIT licensed (full text in `LICENSE.webamp`, shipped in the package). Version included:
   webamp@2.3.1.
 
