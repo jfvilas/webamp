@@ -4,3 +4,6 @@ tests/.out/
 docs/*.tgz
 docs/npm/
 e2e/test-results/
+# the same, when Playwright is run from the root
+test-results/
+playwright-report/
